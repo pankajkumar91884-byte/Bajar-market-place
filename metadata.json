@@ -1,0 +1,10 @@
+{
+  "name": "Bazaar Marketplace",
+  "description": "A professional mobile product marketplace application styled like OLX, enabling users to list products, chat, negotiate, filter by location, and access comprehensive developer architecture documentation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
